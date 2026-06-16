@@ -1,1056 +1,1474 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dossiê de Carreira — Jácio Alves</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --navy:   #0f172a;
-      --navy2:  #1e293b;
-      --accent: #3b82f6;
-      --accent-light: #eff6ff;
-      --text:   #1e293b;
-      --muted:  #64748b;
-      --border: #e2e8f0;
-      --bg:     #f8fafc;
-      --white:  #ffffff;
-      --r:      10px;
-    }
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dossiê de Carreira — Jácio Alves</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <style>
+        :root {
+            --navy: #0f172a;
+            --navy2: #1e293b;
+            --accent: #3b82f6;
+            --accent-light: #eff6ff;
+            --text: #1e293b;
+            --muted: #64748b;
+            --border: #e2e8f0;
+            --bg: #f8fafc;
+            --white: #ffffff;
+            --r: 10px;
+        }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body { font-family: 'Inter', sans-serif; font-size: 15px; line-height: 1.7; color: var(--text); background: var(--bg); }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-    /* ── HERO ──────────────────────────────── */
-    .hero {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      min-height: 100vh;
-      background: var(--navy);
-    }
+        html {
+            scroll-behavior: smooth;
+        }
 
-    .hero-left {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      padding: 80px 64px 80px 72px;
-      position: relative;
-      z-index: 2;
-    }
+        body {
+            font-family: 'Inter', sans-serif;
+            font-size: 15px;
+            line-height: 1.7;
+            color: var(--text);
+            background: var(--bg);
+        }
 
-    .hero-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 11.5px;
-      font-weight: 600;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 22px;
-    }
-    .hero-eyebrow::before {
-      content: '';
-      display: inline-block;
-      width: 28px;
-      height: 2px;
-      background: var(--accent);
-      border-radius: 2px;
-    }
+        /* ── HERO ──────────────────────────────── */
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            min-height: 100vh;
+            background: var(--navy);
+        }
 
-    .hero-left h1 {
-      font-size: 52px;
-      font-weight: 800;
-      color: #fff;
-      letter-spacing: -1.5px;
-      line-height: 1.08;
-      margin-bottom: 16px;
-    }
+        .hero-left {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 80px 64px 80px 72px;
+            position: relative;
+            z-index: 2;
+        }
 
-    .hero-role {
-      font-size: 16px;
-      font-weight: 500;
-      color: #94a3b8;
-      margin-bottom: 8px;
-    }
-    .hero-role strong { color: #cbd5e1; }
+        .hero-eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 11.5px;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 22px;
+        }
 
-    .hero-school {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-size: 13px;
-      color: #64748b;
-      margin-bottom: 32px;
-    }
-    .hero-school::before {
-      content: '';
-      width: 6px; height: 6px;
-      border-radius: 50%;
-      background: var(--accent);
-      flex-shrink: 0;
-    }
+        .hero-eyebrow::before {
+            content: '';
+            display: inline-block;
+            width: 28px;
+            height: 2px;
+            background: var(--accent);
+            border-radius: 2px;
+        }
 
-    .hero-bio {
-      font-size: 15px;
-      line-height: 1.75;
-      color: #94a3b8;
-      max-width: 420px;
-      margin-bottom: 40px;
-    }
+        .hero-left h1 {
+            font-size: 52px;
+            font-weight: 800;
+            color: #fff;
+            letter-spacing: -1.5px;
+            line-height: 1.08;
+            margin-bottom: 16px;
+        }
 
-    .hero-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-    .hero-links a {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      font-size: 13.5px;
-      font-weight: 500;
-      padding: 10px 18px;
-      border-radius: 8px;
-      text-decoration: none;
-      transition: all 0.15s;
-    }
-    .hero-links a.outline {
-      background: transparent;
-      border: 1px solid #334155;
-      color: #94a3b8;
-    }
-    .hero-links a.outline:hover {
-      border-color: #64748b;
-      color: #e2e8f0;
-      background: #1e293b;
-    }
-    .hero-links a.solid {
-      background: var(--accent);
-      border: 1px solid var(--accent);
-      color: #fff;
-    }
-    .hero-links a.solid:hover { background: #2563eb; border-color: #2563eb; }
+        .hero-role {
+            font-size: 16px;
+            font-weight: 500;
+            color: #94a3b8;
+            margin-bottom: 8px;
+        }
 
-    .hero-right {
-      position: relative;
-      overflow: hidden;
-    }
-    .hero-right img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center top;
-      display: block;
-    }
-    /* gradient that bleeds from the dark left into the photo */
-    .hero-right::before {
-      content: '';
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(to right, var(--navy) 0%, rgba(15,23,42,0.35) 40%, transparent 70%);
-      z-index: 1;
-    }
+        .hero-role strong {
+            color: #cbd5e1;
+        }
 
-    .hero-scroll {
-      position: absolute;
-      bottom: 32px;
-      left: 72px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      color: #475569;
-      font-size: 12px;
-      font-weight: 500;
-      letter-spacing: 0.5px;
-      z-index: 3;
-    }
-    .hero-scroll::after {
-      content: '';
-      display: block;
-      width: 40px;
-      height: 1px;
-      background: #334155;
-    }
+        .hero-school {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 13px;
+            color: #64748b;
+            margin-bottom: 32px;
+        }
 
-    @media (max-width: 768px) {
-      .hero { grid-template-columns: 1fr; min-height: auto; }
-      .hero-right { height: 340px; }
-      .hero-left { padding: 52px 28px 48px; }
-      .hero-left h1 { font-size: 36px; }
-      .hero-scroll { display: none; }
-    }
+        .hero-school::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--accent);
+            flex-shrink: 0;
+        }
 
-    /* ── LAYOUT ─────────────────────────────── */
-    .wrap {
-      max-width: 900px;
-      margin: 0 auto;
-      padding: 0 28px 100px;
-    }
+        .hero-bio {
+            font-size: 15px;
+            line-height: 1.75;
+            color: #94a3b8;
+            max-width: 420px;
+            margin-bottom: 40px;
+        }
 
-    section { padding-top: 72px; }
+        .hero-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
 
-    .section-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 1.5px;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 6px;
-    }
-    .section-label::before {
-      content: '';
-      width: 20px; height: 2px;
-      background: var(--accent);
-      border-radius: 2px;
-    }
+        .hero-links a {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 13.5px;
+            font-weight: 500;
+            padding: 10px 18px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.15s;
+        }
 
-    h2.st {
-      font-size: 26px;
-      font-weight: 700;
-      color: var(--navy);
-      letter-spacing: -0.5px;
-      margin-bottom: 28px;
-      padding-bottom: 20px;
-      border-bottom: 1px solid var(--border);
-    }
+        .hero-links a.outline {
+            background: transparent;
+            border: 1px solid #334155;
+            color: #94a3b8;
+        }
 
-    h3.sub {
-      font-size: 11.5px;
-      font-weight: 700;
-      color: var(--muted);
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      margin: 32px 0 12px;
-    }
+        .hero-links a.outline:hover {
+            border-color: #64748b;
+            color: #e2e8f0;
+            background: #1e293b;
+        }
 
-    p { margin-bottom: 12px; color: #334155; }
-    p:last-child { margin-bottom: 0; }
-    ul { padding-left: 20px; margin-bottom: 12px; }
-    li { margin-bottom: 6px; color: #334155; }
-    strong { color: var(--navy); }
+        .hero-links a.solid {
+            background: var(--accent);
+            border: 1px solid var(--accent);
+            color: #fff;
+        }
 
-    /* ── CARDS ──────────────────────────────── */
-    .card {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: var(--r);
-      padding: 20px 22px;
-      margin-bottom: 12px;
-    }
-    .card h4 { font-size: 15px; font-weight: 600; color: var(--navy); margin-bottom: 4px; }
-    .card-meta { font-size: 12px; color: var(--accent); font-weight: 500; margin-bottom: 10px; }
-    .card p { font-size: 14px; }
+        .hero-links a.solid:hover {
+            background: #2563eb;
+            border-color: #2563eb;
+        }
 
-    /* ── TAGS ───────────────────────────────── */
-    .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 10px; }
-    .tag {
-      font-size: 12.5px;
-      font-weight: 500;
-      padding: 4px 11px;
-      border-radius: 6px;
-      border: 1px solid var(--border);
-      background: var(--white);
-      color: var(--navy2);
-    }
-    .tag.blue { background: var(--accent-light); border-color: #bfdbfe; color: #1d4ed8; }
+        .hero-right {
+            position: relative;
+            overflow: hidden;
+        }
 
-    /* ── TWO-COL ────────────────────────────── */
-    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    @media (max-width: 620px) { .two-col { grid-template-columns: 1fr; } }
+        .hero-right img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
+            display: block;
+        }
 
-    /* ── HIGHLIGHT ──────────────────────────── */
-    .highlight {
-      background: var(--accent-light);
-      border: 1px solid #bfdbfe;
-      border-radius: var(--r);
-      padding: 16px 20px;
-      margin-bottom: 20px;
-    }
-    .highlight p { color: #1e40af; }
+        /* gradient that bleeds from the dark left into the photo */
+        .hero-right::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to right, var(--navy) 0%, rgba(15, 23, 42, 0.35) 40%, transparent 70%);
+            z-index: 1;
+        }
 
-    /* ── TABLE ──────────────────────────────── */
-    .compare-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 14px;
-      background: var(--white);
-      border-radius: var(--r);
-      overflow: hidden;
-      border: 1px solid var(--border);
-      margin-top: 4px;
-    }
-    .compare-table th {
-      background: var(--navy);
-      color: #fff;
-      padding: 12px 16px;
-      text-align: left;
-      font-size: 12.5px;
-      font-weight: 600;
-    }
-    .compare-table td {
-      padding: 11px 16px;
-      border-bottom: 1px solid var(--border);
-      color: #334155;
-      vertical-align: top;
-    }
-    .compare-table tr:last-child td { border-bottom: none; }
-    .compare-table tr:nth-child(even) td { background: #f8fafc; }
-    .ok  { color: #16a34a; font-weight: 600; }
-    .gap { color: #dc2626; font-weight: 600; }
+        .hero-scroll {
+            position: absolute;
+            bottom: 32px;
+            left: 72px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: #475569;
+            font-size: 12px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            z-index: 3;
+        }
 
-    /* ── TIMELINE ───────────────────────────── */
-    .timeline { position: relative; padding-left: 30px; }
-    .timeline::before {
-      content: '';
-      position: absolute;
-      left: 7px; top: 8px; bottom: 0;
-      width: 2px;
-      background: var(--border);
-    }
-    .tl-item { position: relative; margin-bottom: 28px; }
-    .tl-item::before {
-      content: '';
-      position: absolute;
-      left: -26px; top: 7px;
-      width: 10px; height: 10px;
-      border-radius: 50%;
-      background: var(--accent);
-      border: 2px solid var(--bg);
-      box-shadow: 0 0 0 2px var(--accent);
-    }
-    .tl-date { font-size: 12px; color: var(--muted); font-weight: 500; margin-bottom: 3px; }
-    .tl-item h4 { font-size: 14.5px; font-weight: 600; color: var(--navy); margin-bottom: 4px; }
-    .tl-item p { font-size: 14px; margin-bottom: 0; }
+        .hero-scroll::after {
+            content: '';
+            display: block;
+            width: 40px;
+            height: 1px;
+            background: #334155;
+        }
 
-    /* ── TEAM GRID ──────────────────────────── */
-    .team-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; }
-    @media (max-width: 620px) { .team-grid { grid-template-columns: repeat(2, 1fr); } }
-    .team-card {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-radius: var(--r);
-      padding: 16px 12px;
-      text-align: center;
-    }
-    .avatar {
-      width: 42px; height: 42px;
-      border-radius: 50%;
-      background: var(--navy);
-      color: #fff;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 15px; font-weight: 700;
-      margin: 0 auto 10px;
-    }
-    .team-card h5 { font-size: 13px; font-weight: 600; color: var(--navy); margin-bottom: 4px; }
-    .team-card p { font-size: 12px; color: var(--muted); margin: 0; }
+        @media (max-width: 768px) {
+            .hero {
+                grid-template-columns: 1fr;
+                min-height: auto;
+            }
 
-    /* ── ROADMAP ────────────────────────────── */
-    .roadmap { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-    @media (max-width: 620px) { .roadmap { grid-template-columns: 1fr; } }
-    .roadmap-col { background: var(--white); border: 1px solid var(--border); border-radius: var(--r); overflow: hidden; }
-    .roadmap-col .col-hd { background: var(--navy); color: #fff; font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; padding: 10px 16px; }
-    .roadmap-col ul { padding: 14px 16px 14px 32px; margin: 0; }
-    .roadmap-col li { font-size: 13.5px; margin-bottom: 7px; }
+            .hero-right {
+                height: 340px;
+            }
 
-    /* ── SKILL GROUP ────────────────────────── */
-    .skill-group { margin-bottom: 18px; }
-    .skill-group h4 { font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.6px; margin-bottom: 7px; }
+            .hero-left {
+                padding: 52px 28px 48px;
+            }
 
-    /* ── EVIDENCE ───────────────────────────── */
-    .evidence {
-      background: var(--white);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--accent);
-      border-radius: var(--r);
-      padding: 20px 22px;
-      margin-bottom: 20px;
-    }
-    .ev-type { font-size: 11px; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
-    .evidence h4 { font-size: 15px; font-weight: 600; color: var(--navy); margin-bottom: 14px; }
-    .ev-imgs { display: grid; gap: 10px; margin-bottom: 14px; }
-    .ev-imgs.two { grid-template-columns: 1fr 1fr; }
-    @media (max-width: 600px) { .ev-imgs.two { grid-template-columns: 1fr; } }
-    .ev-imgs img {
-      width: 100%;
-      border-radius: 7px;
-      border: 1px solid var(--border);
-      display: block;
-    }
-    .evidence p { font-size: 14px; margin-bottom: 8px; }
+            .hero-left h1 {
+                font-size: 36px;
+            }
 
-    /* ── QUOTE ──────────────────────────────── */
-    blockquote {
-      border-left: 4px solid var(--accent);
-      background: var(--white);
-      border-radius: 0 var(--r) var(--r) 0;
-      padding: 22px 26px;
-    }
-    blockquote p { font-size: 15.5px; line-height: 1.8; color: #334155; margin-bottom: 16px; }
-    blockquote p:last-child { margin-bottom: 0; }
+            .hero-scroll {
+                display: none;
+            }
+        }
 
-    /* ── BEFORE/AFTER ───────────────────────── */
-    .ba-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 20px; }
-    @media (max-width: 620px) { .ba-grid { grid-template-columns: 1fr; } }
-    .ba-card { background: var(--white); border: 1px solid var(--border); border-radius: var(--r); padding: 20px 22px; }
-    .ba-card .ba-label { font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
-    .ba-card h4 { font-size: 14.5px; font-weight: 600; color: var(--navy); margin-bottom: 8px; }
-    .ba-card p { font-size: 14px; }
-  </style>
+        /* ── LAYOUT ─────────────────────────────── */
+        .wrap {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 28px 100px;
+        }
+
+        section {
+            padding-top: 72px;
+        }
+
+        .section-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 6px;
+        }
+
+        .section-label::before {
+            content: '';
+            width: 20px;
+            height: 2px;
+            background: var(--accent);
+            border-radius: 2px;
+        }
+
+        h2.st {
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--navy);
+            letter-spacing: -0.5px;
+            margin-bottom: 28px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        h3.sub {
+            font-size: 11.5px;
+            font-weight: 700;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin: 32px 0 12px;
+        }
+
+        p {
+            margin-bottom: 12px;
+            color: #334155;
+        }
+
+        p:last-child {
+            margin-bottom: 0;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-bottom: 12px;
+        }
+
+        li {
+            margin-bottom: 6px;
+            color: #334155;
+        }
+
+        strong {
+            color: var(--navy);
+        }
+
+        /* ── CARDS ──────────────────────────────── */
+        .card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--r);
+            padding: 20px 22px;
+            margin-bottom: 12px;
+        }
+
+        .card h4 {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--navy);
+            margin-bottom: 4px;
+        }
+
+        .card-meta {
+            font-size: 12px;
+            color: var(--accent);
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 14px;
+        }
+
+        /* ── TAGS ───────────────────────────────── */
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 7px;
+            margin-bottom: 10px;
+        }
+
+        .tag {
+            font-size: 12.5px;
+            font-weight: 500;
+            padding: 4px 11px;
+            border-radius: 6px;
+            border: 1px solid var(--border);
+            background: var(--white);
+            color: var(--navy2);
+        }
+
+        .tag.blue {
+            background: var(--accent-light);
+            border-color: #bfdbfe;
+            color: #1d4ed8;
+        }
+
+        /* ── TWO-COL ────────────────────────────── */
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        @media (max-width: 620px) {
+            .two-col {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ── HIGHLIGHT ──────────────────────────── */
+        .highlight {
+            background: var(--accent-light);
+            border: 1px solid #bfdbfe;
+            border-radius: var(--r);
+            padding: 16px 20px;
+            margin-bottom: 20px;
+        }
+
+        .highlight p {
+            color: #1e40af;
+        }
+
+        /* ── TABLE ──────────────────────────────── */
+        .compare-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+            background: var(--white);
+            border-radius: var(--r);
+            overflow: hidden;
+            border: 1px solid var(--border);
+            margin-top: 4px;
+        }
+
+        .compare-table th {
+            background: var(--navy);
+            color: #fff;
+            padding: 12px 16px;
+            text-align: left;
+            font-size: 12.5px;
+            font-weight: 600;
+        }
+
+        .compare-table td {
+            padding: 11px 16px;
+            border-bottom: 1px solid var(--border);
+            color: #334155;
+            vertical-align: top;
+        }
+
+        .compare-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .compare-table tr:nth-child(even) td {
+            background: #f8fafc;
+        }
+
+        .ok {
+            color: #16a34a;
+            font-weight: 600;
+        }
+
+        .gap {
+            color: #dc2626;
+            font-weight: 600;
+        }
+
+        /* ── TIMELINE ───────────────────────────── */
+        .timeline {
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 7px;
+            top: 8px;
+            bottom: 0;
+            width: 2px;
+            background: var(--border);
+        }
+
+        .tl-item {
+            position: relative;
+            margin-bottom: 28px;
+        }
+
+        .tl-item::before {
+            content: '';
+            position: absolute;
+            left: -26px;
+            top: 7px;
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: var(--accent);
+            border: 2px solid var(--bg);
+            box-shadow: 0 0 0 2px var(--accent);
+        }
+
+        .tl-date {
+            font-size: 12px;
+            color: var(--muted);
+            font-weight: 500;
+            margin-bottom: 3px;
+        }
+
+        .tl-item h4 {
+            font-size: 14.5px;
+            font-weight: 600;
+            color: var(--navy);
+            margin-bottom: 4px;
+        }
+
+        .tl-item p {
+            font-size: 14px;
+            margin-bottom: 0;
+        }
+
+        /* ── TEAM GRID ──────────────────────────── */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 10px;
+        }
+
+        @media (max-width: 620px) {
+            .team-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        .team-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--r);
+            padding: 16px 12px;
+            text-align: center;
+        }
+
+        .avatar {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: var(--navy);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 15px;
+            font-weight: 700;
+            margin: 0 auto 10px;
+        }
+
+        .team-card h5 {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--navy);
+            margin-bottom: 4px;
+        }
+
+        .team-card p {
+            font-size: 12px;
+            color: var(--muted);
+            margin: 0;
+        }
+
+        /* ── ROADMAP ────────────────────────────── */
+        .roadmap {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+        }
+
+        @media (max-width: 620px) {
+            .roadmap {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .roadmap-col {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--r);
+            overflow: hidden;
+        }
+
+        .roadmap-col .col-hd {
+            background: var(--navy);
+            color: #fff;
+            font-size: 11.5px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding: 10px 16px;
+        }
+
+        .roadmap-col ul {
+            padding: 14px 16px 14px 32px;
+            margin: 0;
+        }
+
+        .roadmap-col li {
+            font-size: 13.5px;
+            margin-bottom: 7px;
+        }
+
+        /* ── SKILL GROUP ────────────────────────── */
+        .skill-group {
+            margin-bottom: 18px;
+        }
+
+        .skill-group h4 {
+            font-size: 12px;
+            font-weight: 600;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            margin-bottom: 7px;
+        }
+
+        /* ── EVIDENCE ───────────────────────────── */
+        .evidence {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--accent);
+            border-radius: var(--r);
+            padding: 20px 22px;
+            margin-bottom: 20px;
+        }
+
+        .ev-type {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--accent);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 4px;
+        }
+
+        .evidence h4 {
+            font-size: 15px;
+            font-weight: 600;
+            color: var(--navy);
+            margin-bottom: 14px;
+        }
+
+        .ev-imgs {
+            display: grid;
+            gap: 10px;
+            margin-bottom: 14px;
+        }
+
+        .ev-imgs.two {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        @media (max-width: 600px) {
+            .ev-imgs.two {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .ev-imgs img {
+            width: 100%;
+            border-radius: 7px;
+            border: 1px solid var(--border);
+            display: block;
+        }
+
+        .evidence p {
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        /* ── QUOTE ──────────────────────────────── */
+        blockquote {
+            border-left: 4px solid var(--accent);
+            background: var(--white);
+            border-radius: 0 var(--r) var(--r) 0;
+            padding: 22px 26px;
+        }
+
+        blockquote p {
+            font-size: 15.5px;
+            line-height: 1.8;
+            color: #334155;
+            margin-bottom: 16px;
+        }
+
+        blockquote p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* ── BEFORE/AFTER ───────────────────────── */
+        .ba-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+            margin-bottom: 20px;
+        }
+
+        @media (max-width: 620px) {
+            .ba-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .ba-card {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: var(--r);
+            padding: 20px 22px;
+        }
+
+        .ba-card .ba-label {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+        }
+
+        .ba-card h4 {
+            font-size: 14.5px;
+            font-weight: 600;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+
+        .ba-card p {
+            font-size: 14px;
+        }
+    </style>
 </head>
+
 <body>
 
-<!-- ══════════════════════════════════════════════
+    <!-- ══════════════════════════════════════════════
      HERO
 ══════════════════════════════════════════════ -->
-<div class="hero" id="home">
-  <div class="hero-left">
-    <span class="hero-eyebrow">Dossiê de Carreira · 2026</span>
-    <h1>Jácio<br>Alves</h1>
-    <p class="hero-role"><strong>Co-founder &amp; CTO</strong> · DogShip &nbsp;·&nbsp; Tech Lead · Movza AI</p>
-    <p class="hero-school">Análise e Desenvolvimento de Sistemas — Cesar School · Último período</p>
-    <p class="hero-bio">
-      Desenvolvedor Full-Stack com foco em mobile e infraestrutura em nuvem.
-      Construo produtos de tecnologia desde a concepção até a produção —
-      liderando equipes, definindo arquitetura e alinhando entrega técnica
-      com objetivos de negócio. Em transição para dedicação integral ao empreendedorismo.
-    </p>
-    <div class="hero-links">
-      <a class="outline" href="https://linkedin.com/in/jacioalves" target="_blank">
-        <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.44-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 110-4.14 2.07 2.07 0 010 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45C23.2 24 24 23.23 24 22.27V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-        LinkedIn
-      </a>
-      <a class="outline" href="https://github.com/jacioalves" target="_blank">
-        <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 .3a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17 4.7 18 5 18 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .3z"/></svg>
-        GitHub
-      </a>
-      <a class="solid" href="#" target="_blank">
-        <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 10v6m0 0l-3-3m3 3l3-3M3 17V7a2 2 0 012-2h6l2 2h6a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
-        Currículo (PDF)
-      </a>
+    <div class="hero" id="home">
+        <div class="hero-left">
+            <span class="hero-eyebrow">Dossiê de Carreira · 2026</span>
+            <h1>Jácio<br>Alves</h1>
+            <p class="hero-role"><strong>Co-founder &amp; CTO</strong> · DogShip &nbsp;·&nbsp; Tech Lead · Movza AI</p>
+            <p class="hero-school">Análise e Desenvolvimento de Sistemas — Cesar School · Último período</p>
+            <p class="hero-bio">
+                Desenvolvedor Full-Stack com foco em mobile e infraestrutura em nuvem.
+                Construo produtos de tecnologia desde a concepção até a produção —
+                liderando equipes, definindo arquitetura e alinhando entrega técnica
+                com objetivos de negócio. Em transição para dedicação integral ao empreendedorismo.
+            </p>
+            <div class="hero-links">
+                <a class="outline" href="https://linkedin.com/in/jacioalves" target="_blank">
+                    <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.44-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.07 2.07 0 110-4.14 2.07 2.07 0 010 4.14zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45C23.2 24 24 23.23 24 22.27V1.73C24 .77 23.2 0 22.22 0z" />
+                    </svg>
+                    LinkedIn
+                </a>
+                <a class="outline" href="https://github.com/jacioalves" target="_blank">
+                    <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M12 .3a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17 4.7 18 5 18 5c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0012 .3z" />
+                    </svg>
+                    GitHub
+                </a>
+                <a class="solid" href="#" target="_blank">
+                    <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M12 10v6m0 0l-3-3m3 3l3-3M3 17V7a2 2 0 012-2h6l2 2h6a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
+                    </svg>
+                    Currículo (PDF)
+                </a>
+            </div>
+            <span class="hero-scroll">Scroll</span>
+        </div>
+
+        <div class="hero-right">
+            <img src="images/perfil.jpg" alt="Jácio Alves" />
+        </div>
     </div>
-    <span class="hero-scroll">Scroll</span>
-  </div>
 
-  <div class="hero-right">
-    <img src="images/perfil.jpg" alt="Jácio Alves" />
-  </div>
-</div>
+    <div class="wrap">
 
-<div class="wrap">
-
-<!-- ══════════════════════════════════════════════
+        <!-- ══════════════════════════════════════════════
      PÁG 1 — PERFIL PROFISSIONAL
 ══════════════════════════════════════════════ -->
-<section id="p1">
-  <span class="section-label">Página 1</span>
-  <h2 class="st">Perfil Profissional</h2>
+        <section id="p1">
+            <span class="section-label">Página 1</span>
+            <h2 class="st">Perfil Profissional</h2>
 
-  <h3 class="sub">Formação Acadêmica</h3>
-  <div class="card">
-    <h4>Análise e Desenvolvimento de Sistemas — Cesar School</h4>
-    <div class="card-meta">2022 – 2026 · Recife, PE · Último período</div>
-    <p>
-      Curso tecnólogo com foco em desenvolvimento de software, arquitetura de sistemas e gestão de projetos.
-      Ao longo da graduação, o aprendizado teórico foi continuamente aplicado em projetos reais —
-      desde experimentos acadêmicos como Maracatronics até produtos comerciais com usuários ativos,
-      como DogShip e Movza AI.
-    </p>
-  </div>
+            <h3 class="sub">Formação Acadêmica</h3>
+            <div class="card">
+                <h4>Análise e Desenvolvimento de Sistemas — Cesar School</h4>
+                <div class="card-meta">2024 – 2026 · Recife, PE · Último período</div>
+                <p>
+                    Curso tecnólogo com foco em desenvolvimento de software, arquitetura de sistemas e gestão de
+                    projetos.
+                    Ao longo da graduação, o aprendizado teórico foi continuamente aplicado em projetos reais —
+                    desde experimentos acadêmicos como Maracatronics até produtos comerciais com usuários ativos,
+                    como DogShip e Movza AI.
+                </p>
+            </div>
 
-  <h3 class="sub">Competências Técnicas</h3>
-  <div class="skill-group">
-    <h4>Mobile &amp; Frontend</h4>
-    <div class="tags">
-      <span class="tag blue">Flutter (high-code)</span>
-      <span class="tag">Dart</span>
-      <span class="tag">React</span>
-      <span class="tag">FlutterFlow → migração</span>
-    </div>
-  </div>
-  <div class="skill-group">
-    <h4>Backend &amp; APIs</h4>
-    <div class="tags">
-      <span class="tag blue">Python / FastAPI</span>
-      <span class="tag">REST APIs</span>
-      <span class="tag">Arquitetura de microsserviços</span>
-      <span class="tag">WebSockets</span>
-    </div>
-  </div>
-  <div class="skill-group">
-    <h4>Infraestrutura &amp; Cloud</h4>
-    <div class="tags">
-      <span class="tag blue">AWS — RDS · S3 · Lambda · EC2</span>
-      <span class="tag">Supabase</span>
-      <span class="tag">MongoDB</span>
-      <span class="tag">PostgreSQL</span>
-      <span class="tag">Docker</span>
-      <span class="tag">CI/CD</span>
-    </div>
-  </div>
-  <div class="skill-group">
-    <h4>Gestão &amp; Processo</h4>
-    <div class="tags">
-      <span class="tag">Scrum / Sprints</span>
-      <span class="tag">Kanban</span>
-      <span class="tag">Git / GitHub</span>
-      <span class="tag">Business Model Canvas</span>
-      <span class="tag">Equity planning</span>
-    </div>
-  </div>
+            <h3 class="sub">Competências Técnicas</h3>
+            <div class="skill-group">
+                <h4>Mobile &amp; Frontend</h4>
+                <div class="tags">
+                    <span class="tag blue">Flutter (high-code)</span>
+                    <span class="tag">Dart</span>
+                    <span class="tag">React</span>
+                    <span class="tag">FlutterFlow → migração</span>
+                </div>
+            </div>
+            <div class="skill-group">
+                <h4>Backend &amp; APIs</h4>
+                <div class="tags">
+                    <span class="tag blue">Python / FastAPI</span>
+                    <span class="tag">REST APIs</span>
+                    <span class="tag">Arquitetura de microsserviços</span>
+                    <span class="tag">WebSockets</span>
+                </div>
+            </div>
+            <div class="skill-group">
+                <h4>Infraestrutura &amp; Cloud</h4>
+                <div class="tags">
+                    <span class="tag blue">AWS — RDS · S3 · Lambda · EC2</span>
+                    <span class="tag">Supabase</span>
+                    <span class="tag">MongoDB</span>
+                    <span class="tag">PostgreSQL</span>
+                    <span class="tag">Docker</span>
+                    <span class="tag">CI/CD</span>
+                </div>
+            </div>
+            <div class="skill-group">
+                <h4>Gestão &amp; Processo</h4>
+                <div class="tags">
+                    <span class="tag">Scrum / Sprints</span>
+                    <span class="tag">Kanban</span>
+                    <span class="tag">Git / GitHub</span>
+                    <span class="tag">Business Model Canvas</span>
+                    <span class="tag">Equity planning</span>
+                </div>
+            </div>
 
-  <h3 class="sub">Competências Comportamentais</h3>
-  <div class="two-col">
-    <div class="card">
-      <h4>Liderança Técnica</h4>
-      <p>Definir direção técnica para o time, tomar decisões de arquitetura com impacto estratégico e manter coerência entre frentes distintas — front, back e infra.</p>
-    </div>
-    <div class="card">
-      <h4>Visão Sistêmica</h4>
-      <p>Enxergar como as partes se conectam: decisões de banco que afetam performance, escolhas de infra que determinam custo, arquitetura que define velocidade de crescimento.</p>
-    </div>
-    <div class="card">
-      <h4>Negociação</h4>
-      <p>Alinhamento entre frentes técnica e comercial — traduzir viabilidade de engenharia em linguagem de negócio e vice-versa, sem perder precisão dos dois lados.</p>
-    </div>
-    <div class="card">
-      <h4>Delegação Estratégica</h4>
-      <p>Distribuir responsabilidades conforme o perfil de cada membro, garantindo autonomia do time sem perder visibilidade das entregas e da qualidade do código.</p>
-    </div>
-  </div>
+            <h3 class="sub">Competências Comportamentais</h3>
+            <div class="two-col">
+                <div class="card">
+                    <h4>Liderança Técnica</h4>
+                    <p>Definir direção técnica para o time, tomar decisões de arquitetura com impacto estratégico e
+                        manter coerência entre frentes distintas — front, back e infra.</p>
+                </div>
+                <div class="card">
+                    <h4>Visão Sistêmica</h4>
+                    <p>Enxergar como as partes se conectam: decisões de banco que afetam performance, escolhas de infra
+                        que determinam custo, arquitetura que define velocidade de crescimento.</p>
+                </div>
+                <div class="card">
+                    <h4>Negociação</h4>
+                    <p>Alinhamento entre frentes técnica e comercial — traduzir viabilidade de engenharia em linguagem
+                        de negócio e vice-versa, sem perder precisão dos dois lados.</p>
+                </div>
+                <div class="card">
+                    <h4>Delegação Estratégica</h4>
+                    <p>Distribuir responsabilidades conforme o perfil de cada membro, garantindo autonomia do time sem
+                        perder visibilidade das entregas e da qualidade do código.</p>
+                </div>
+            </div>
 
-  <h3 class="sub">Projetos Relevantes</h3>
-  <div class="card">
-    <h4>DogShip</h4>
-    <div class="card-meta">Co-founder · CTO · Tech Lead &nbsp;·&nbsp; 2025 – Presente</div>
-    <p>
-      Plataforma de monitoramento e logística para o setor pet, com foco em hotéis e hospedagens para animais.
-      Permite que tutores acompanhem em tempo real a estadia do pet enquanto os parceiros gerenciam check-ins,
-      reservas e métricas de operação. Responsabilidades: arquitetura completa (Flutter + FastAPI + AWS),
-      definição do modelo de negócios via BMC, liderança do time de três desenvolvedores, e acompanhamento
-      das métricas de adoção junto aos parceiros comerciais.
-    </p>
-    <div class="tags" style="margin-top:8px;">
-      <span class="tag">Flutter</span><span class="tag">FastAPI</span><span class="tag">AWS</span><span class="tag">Supabase</span><span class="tag">B2B · B2C</span>
-    </div>
-  </div>
-  <div class="card">
-    <h4>Movza AI</h4>
-    <div class="card-meta">Tech Lead · Migração high-code &nbsp;·&nbsp; Abril 2026</div>
-    <p>
-      Aplicativo de IA voltado ao usuário final. Em abril de 2026, conduzi a migração completa do app
-      de FlutterFlow para Flutter nativo. A decisão foi motivada pelas limitações de customização,
-      performance e custo da plataforma anterior. A migração permitiu maior controle sobre o código,
-      redução de dependências externas e habilitação de funcionalidades impossíveis no low-code.
-    </p>
-    <div class="tags" style="margin-top:8px;">
-      <span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Migração low-code → high-code</span>
-    </div>
-  </div>
-  <div class="card">
-    <h4>Maracatronics</h4>
-    <div class="card-meta">Projeto Acadêmico · Cesar School</div>
-    <p>
-      Projeto interdisciplinar desenvolvido na Cesar School com equipe multidisciplinar. Exercício de
-      colaboração em time, metodologias ágeis e engenharia de software aplicada com entregas revisadas por pares.
-    </p>
-  </div>
-</section>
+            <h3 class="sub">Projetos Relevantes</h3>
+            <div class="card">
+                <h4>DogShip</h4>
+                <div class="card-meta">Co-founder · CTO · Tech Lead &nbsp;·&nbsp; 2025 – Presente</div>
+                <p>
+                    Plataforma de monitoramento e logística para o setor pet, com foco em hotéis e hospedagens para
+                    animais.
+                    Permite que tutores acompanhem em tempo real a estadia do pet enquanto os parceiros gerenciam
+                    check-ins,
+                    reservas e métricas de operação. Responsabilidades: arquitetura completa (Flutter + FastAPI + AWS),
+                    definição do modelo de negócios via BMC, liderança do time de três desenvolvedores, e acompanhamento
+                    das métricas de adoção junto aos parceiros comerciais.
+                </p>
+                <div class="tags" style="margin-top:8px;">
+                    <span class="tag">Flutter</span><span class="tag">FastAPI</span><span class="tag">AWS</span><span
+                        class="tag">Supabase</span><span class="tag">B2B · B2C</span>
+                </div>
+            </div>
+            <div class="card">
+                <h4>Movza AI</h4>
+                <div class="card-meta">Tech Lead · Migração high-code &nbsp;·&nbsp; Abril 2026</div>
+                <p>
+                    Aplicativo de IA voltado ao usuário final. Em abril de 2026, conduzi a migração completa do app
+                    de FlutterFlow para Flutter nativo. A decisão foi motivada pelas limitações de customização,
+                    performance e custo da plataforma anterior. A migração permitiu maior controle sobre o código,
+                    redução de dependências externas e habilitação de funcionalidades impossíveis no low-code.
+                </p>
+                <div class="tags" style="margin-top:8px;">
+                    <span class="tag">Flutter</span><span class="tag">Dart</span><span class="tag">Migração low-code →
+                        high-code</span>
+                </div>
+            </div>
+            <div class="card">
+                <h4>Maracatronics</h4>
+                <div class="card-meta">Projeto Acadêmico · Cesar School</div>
+                <p>
+                    Projeto interdisciplinar desenvolvido na Cesar School com equipe multidisciplinar. Exercício de
+                    colaboração em time, metodologias ágeis e engenharia de software aplicada com entregas revisadas por
+                    pares.
+                </p>
+            </div>
+        </section>
 
-<!-- ══════════════════════════════════════════════
+        <!-- ══════════════════════════════════════════════
      PÁG 2 — DIAGNÓSTICO PROFISSIONAL
 ══════════════════════════════════════════════ -->
-<section id="p2">
-  <span class="section-label">Página 2</span>
-  <h2 class="st">Diagnóstico Profissional</h2>
+        <section id="p2">
+            <span class="section-label">Página 2</span>
+            <h2 class="st">Diagnóstico Profissional</h2>
 
-  <div class="highlight">
-    <p>
-      <strong>Momento atual:</strong> Profissional em transição deliberada — de colaborador CLT (Digix, até março/2026)
-      para empreendedor em tempo integral. Essa mudança foi planejada ao longo de meses como consequência
-      do crescimento das startups e da consciência de que <strong>foco é uma vantagem competitiva</strong>.
-    </p>
-  </div>
+            <div class="highlight">
+                <p>
+                    <strong>Momento atual:</strong> Profissional em transição deliberada — de colaborador CLT (Digix,
+                    até março/2026)
+                    para empreendedor em tempo integral. Essa mudança foi planejada ao longo de meses como consequência
+                    do crescimento das startups e da consciência de que <strong>foco é uma vantagem
+                        competitiva</strong>.
+                </p>
+            </div>
 
-  <h3 class="sub">O que faço bem</h3>
-  <ul>
-    <li><strong>Arquitetura de soluções complexas:</strong> projetar sistemas que consideram escalabilidade, custo de infraestrutura e manutenibilidade desde o início</li>
-    <li><strong>Migração de sistemas low-code para high-code:</strong> experiência prática comprovada com o Movza AI — mapeamento de dependências e estratégia de migração incremental</li>
-    <li><strong>Construção de MVPs com velocidade:</strong> habilidade de ir do zero ao produto funcional em produção com recursos limitados</li>
-    <li><strong>Integração de frentes técnicas:</strong> garantir que back-end, front-end e infraestrutura se comuniquem de forma coesa, sem silos de conhecimento no time</li>
-    <li><strong>Tradução técnico-comercial:</strong> comunicar limitações e possibilidades técnicas para stakeholders não-técnicos, sem perder precisão</li>
-  </ul>
+            <h3 class="sub">O que faço bem</h3>
+            <ul>
+                <li><strong>Arquitetura de soluções complexas:</strong> projetar sistemas que consideram escalabilidade,
+                    custo de infraestrutura e manutenibilidade desde o início</li>
+                <li><strong>Migração de sistemas low-code para high-code:</strong> experiência prática comprovada com o
+                    Movza AI — mapeamento de dependências e estratégia de migração incremental</li>
+                <li><strong>Construção de MVPs com velocidade:</strong> habilidade de ir do zero ao produto funcional em
+                    produção com recursos limitados</li>
+                <li><strong>Integração de frentes técnicas:</strong> garantir que back-end, front-end e infraestrutura
+                    se comuniquem de forma coesa, sem silos de conhecimento no time</li>
+                <li><strong>Tradução técnico-comercial:</strong> comunicar limitações e possibilidades técnicas para
+                    stakeholders não-técnicos, sem perder precisão</li>
+            </ul>
 
-  <h3 class="sub">Dinâmica em Equipe — Time DogShip</h3>
-  <div class="team-grid">
-    <div class="team-card">
-      <div class="avatar">J</div>
-      <h5>Jácio</h5>
-      <p>Co-founder · CTO<br>Arquitetura e liderança técnica</p>
-    </div>
-    <div class="team-card">
-      <div class="avatar">L</div>
-      <h5>Lucas R.</h5>
-      <p>Co-founder · CEO<br>Estratégia e parceiros</p>
-    </div>
-    <div class="team-card">
-      <div class="avatar">A</div>
-      <h5>Arthur</h5>
-      <p>Desenvolvedor<br>Back-end e APIs</p>
-    </div>
-    <div class="team-card">
-      <div class="avatar">P</div>
-      <h5>Peu</h5>
-      <p>Desenvolvedor<br>Dados e vendas</p>
-    </div>
-    <div class="team-card">
-      <div class="avatar">Lu</div>
-      <h5>Luís</h5>
-      <p>Desenvolvedor<br>Front-end e UX</p>
-    </div>
-  </div>
+            <h3 class="sub">Dinâmica em Equipe — Time DogShip</h3>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="avatar">J</div>
+                    <h5>Jácio</h5>
+                    <p>Co-founder · CTO<br>Arquitetura e liderança técnica</p>
+                </div>
+                <div class="team-card">
+                    <div class="avatar">L</div>
+                    <h5>Lucas R.</h5>
+                    <p>Co-founder · CEO<br>Estratégia e parceiros</p>
+                </div>
+                <div class="team-card">
+                    <div class="avatar">A</div>
+                    <h5>Arthur</h5>
+                    <p>Desenvolvedor<br>Back-end e APIs</p>
+                </div>
+                <div class="team-card">
+                    <div class="avatar">P</div>
+                    <h5>Peu</h5>
+                    <p>Desenvolvedor<br>Dados e vendas</p>
+                </div>
+                <div class="team-card">
+                    <div class="avatar">Lu</div>
+                    <h5>Luís</h5>
+                    <p>Desenvolvedor<br>Front-end e UX</p>
+                </div>
+            </div>
 
-  <h3 class="sub">Pontos de Melhoria</h3>
-  <div class="two-col">
-    <div class="card">
-      <h4>Balancear código x estratégia</h4>
-      <p>O cargo de CTO exige crescente distância do código operacional e maior presença em decisões de produto, pessoas e mercado. O desafio está em saber quando se aprofundar tecnicamente e quando delegar para focar no nível estratégico.</p>
-    </div>
-    <div class="card">
-      <h4>Antecipar delegações</h4>
-      <p>Existe tendência a acumular decisões técnicas antes de delegar, criando gargalos. A melhoria está em definir critérios de aceite e escopo com antecedência, dando ao time autonomia real para avançar sem aprovação constante.</p>
-    </div>
-    <div class="card">
-      <h4>Inglês profissional oral</h4>
-      <p>A fluência em leitura e escrita já existe. O ponto de desenvolvimento está na comunicação oral — pitch, negociação e entrevistas em inglês — que demanda prática específica além da habilidade passiva.</p>
-    </div>
-    <div class="card">
-      <h4>Gestão financeira</h4>
-      <p>Com rodadas de investimento no horizonte, aprofundar o entendimento sobre modelagem de cap table, valuation e estruturas de equity é um ponto de atenção concreto para os próximos meses.</p>
-    </div>
-  </div>
-</section>
+            <h3 class="sub">Pontos de Melhoria</h3>
+            <div class="two-col">
+                <div class="card">
+                    <h4>Balancear código x estratégia</h4>
+                    <p>O cargo de CTO exige crescente distância do código operacional e maior presença em decisões de
+                        produto, pessoas e mercado. O desafio está em saber quando se aprofundar tecnicamente e quando
+                        delegar para focar no nível estratégico.</p>
+                </div>
+                <div class="card">
+                    <h4>Antecipar delegações</h4>
+                    <p>Existe tendência a acumular decisões técnicas antes de delegar, criando gargalos. A melhoria está
+                        em definir critérios de aceite e escopo com antecedência, dando ao time autonomia real para
+                        avançar sem aprovação constante.</p>
+                </div>
+                <div class="card">
+                    <h4>Inglês profissional oral</h4>
+                    <p>A fluência em leitura e escrita já existe. O ponto de desenvolvimento está na comunicação oral —
+                        pitch, negociação e entrevistas em inglês — que demanda prática específica além da habilidade
+                        passiva.</p>
+                </div>
+                <div class="card">
+                    <h4>Gestão financeira</h4>
+                    <p>Com rodadas de investimento no horizonte, aprofundar o entendimento sobre modelagem de cap table,
+                        valuation e estruturas de equity é um ponto de atenção concreto para os próximos meses.</p>
+                </div>
+            </div>
+        </section>
 
-<!-- ══════════════════════════════════════════════
+        <!-- ══════════════════════════════════════════════
      PÁG 3 — CONTEXTO E EMPREGABILIDADE
 ══════════════════════════════════════════════ -->
-<section id="p3">
-  <span class="section-label">Página 3</span>
-  <h2 class="st">Contexto e Empregabilidade</h2>
+        <section id="p3">
+            <span class="section-label">Página 3</span>
+            <h2 class="st">Contexto e Empregabilidade</h2>
 
-  <h3 class="sub">Análise de Mercado</h3>
-  <p>
-    O mercado de <strong>vet-techs</strong> no Brasil está em expansão acelerada, impulsionado pelo crescimento
-    do setor pet — estimado em R$ 68 bilhões em 2024 — e pela digitalização de serviços historicamente analógicos
-    (clínicas, grooming, pet hotels, transporte). A DogShip se posiciona nesse segmento com monitoramento em tempo
-    real, diferenciando-se pela experiência do tutor.
-  </p>
-  <p>
-    O ecossistema de <strong>IA aplicada a produtos B2C</strong> segue aquecido, com crescente demanda por
-    profissionais que dominem tanto a engenharia quanto a visão de produto. O Movza AI está posicionado nesse
-    espaço com o diferencial de ser desenvolvido com código nativo e controle total sobre a experiência do usuário.
-  </p>
+            <h3 class="sub">Análise de Mercado</h3>
+            <p>
+                O mercado de <strong>vet-techs</strong> no Brasil está em expansão acelerada, impulsionado pelo
+                crescimento
+                do setor pet — estimado em R$ 68 bilhões em 2024 — e pela digitalização de serviços historicamente
+                analógicos
+                (clínicas, grooming, pet hotels, transporte). A DogShip se posiciona nesse segmento com monitoramento em
+                tempo
+                real, diferenciando-se pela experiência do tutor.
+            </p>
+            <p>
+                O ecossistema de <strong>IA aplicada a produtos B2C</strong> segue aquecido, com crescente demanda por
+                profissionais que dominem tanto a engenharia quanto a visão de produto. O Movza AI está posicionado
+                nesse
+                espaço com o diferencial de ser desenvolvido com código nativo e controle total sobre a experiência do
+                usuário.
+            </p>
 
-  <h3 class="sub">Mapa de Networking</h3>
-  <div class="two-col">
-    <div>
-      <div class="card">
-        <h4>Lucas Rebelatto</h4>
-        <div class="card-meta">Co-founder · CEO DogShip</div>
-        <p>Sócio responsável pela frente comercial, expansão de parceiros e estratégia de go-to-market.</p>
-      </div>
-      <div class="card">
-        <h4>Hostel4Pets &amp; Parceiros</h4>
-        <div class="card-meta">Stakeholders Comerciais</div>
-        <p>Primeiros parceiros da DogShip. Fonte direta de feedback sobre o produto e validação do modelo de negócio.</p>
-      </div>
-    </div>
-    <div>
-      <div class="card">
-        <h4>Comunidade Cesar School</h4>
-        <div class="card-meta">Rede Acadêmica</div>
-        <p>Professores, colegas e alumni que formam a base da rede técnica local, incluindo potenciais colaboradores futuros.</p>
-      </div>
-      <div class="card">
-        <h4>Investidores &amp; Mentores</h4>
-        <div class="card-meta">Ecossistema de Startups</div>
-        <p>Conexões com o ecossistema de inovação em Recife e Nordeste — aceleradoras, eventos e programas de fomento.</p>
-      </div>
-    </div>
-  </div>
+            <h3 class="sub">Mapa de Networking</h3>
+            <div class="two-col">
+                <div>
+                    <div class="card">
+                        <h4>Lucas Rebelatto</h4>
+                        <div class="card-meta">Co-founder · CEO DogShip</div>
+                        <p>Sócio responsável pela frente comercial, expansão de parceiros e estratégia de go-to-market.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <h4>Hostel4Pets &amp; Parceiros</h4>
+                        <div class="card-meta">Stakeholders Comerciais</div>
+                        <p>Primeiros parceiros da DogShip. Fonte direta de feedback sobre o produto e validação do
+                            modelo de negócio.</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="card">
+                        <h4>Comunidade Cesar School</h4>
+                        <div class="card-meta">Rede Acadêmica</div>
+                        <p>Professores, colegas e alumni que formam a base da rede técnica local, incluindo potenciais
+                            colaboradores futuros.</p>
+                    </div>
+                    <div class="card">
+                        <h4>Investidores &amp; Mentores</h4>
+                        <div class="card-meta">Ecossistema de Startups</div>
+                        <p>Conexões com o ecossistema de inovação em Recife e Nordeste — aceleradoras, eventos e
+                            programas de fomento.</p>
+                    </div>
+                </div>
+            </div>
 
-  <h3 class="sub">Requisitos do Mercado vs. Perfil Atual</h3>
-  <table class="compare-table">
-    <thead>
-      <tr>
-        <th>O que o mercado exige</th>
-        <th>Situação atual</th>
-        <th>Status</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>Liderança técnica comprovada com time real</td>
-        <td>Tech Lead ativo no DogShip (3 devs) e no Movza AI</td>
-        <td class="ok">Atende</td>
-      </tr>
-      <tr>
-        <td>Produtos em produção com usuários reais</td>
-        <td>DogShip com parceiros ativos; Movza AI pós-migração em produção</td>
-        <td class="ok">Atende</td>
-      </tr>
-      <tr>
-        <td>Domínio de cloud e arquitetura escalável</td>
-        <td>AWS (RDS, S3, Lambda, EC2), Supabase, MongoDB em uso real</td>
-        <td class="ok">Atende</td>
-      </tr>
-      <tr>
-        <td>Inglês fluente para negociações internacionais</td>
-        <td>Leitura e escrita fluente; oral em desenvolvimento via aulas e mock interviews</td>
-        <td class="gap">Em progresso</td>
-      </tr>
-      <tr>
-        <td>Visão de negócio e comunicação com não-técnicos</td>
-        <td>Experiência direta no alinhamento entre engenharia, CEO e parceiros comerciais</td>
-        <td class="ok">Atende</td>
-      </tr>
-      <tr>
-        <td>Gestão financeira e modelagem de investimento</td>
-        <td>Noção base de equity e cap table; aprofundamento em curso</td>
-        <td class="gap">Em progresso</td>
-      </tr>
-    </tbody>
-  </table>
-</section>
+            <h3 class="sub">Requisitos do Mercado vs. Perfil Atual</h3>
+            <table class="compare-table">
+                <thead>
+                    <tr>
+                        <th>O que o mercado exige</th>
+                        <th>Situação atual</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Liderança técnica comprovada com time real</td>
+                        <td>Tech Lead ativo no DogShip (3 devs) e no Movza AI</td>
+                        <td class="ok">Atende</td>
+                    </tr>
+                    <tr>
+                        <td>Produtos em produção com usuários reais</td>
+                        <td>DogShip com parceiros ativos; Movza AI pós-migração em produção</td>
+                        <td class="ok">Atende</td>
+                    </tr>
+                    <tr>
+                        <td>Domínio de cloud e arquitetura escalável</td>
+                        <td>AWS (RDS, S3, Lambda, EC2), Supabase, MongoDB em uso real</td>
+                        <td class="ok">Atende</td>
+                    </tr>
+                    <tr>
+                        <td>Inglês fluente para negociações internacionais</td>
+                        <td>Leitura e escrita fluente; oral em desenvolvimento via aulas e mock interviews</td>
+                        <td class="gap">Em progresso</td>
+                    </tr>
+                    <tr>
+                        <td>Visão de negócio e comunicação com não-técnicos</td>
+                        <td>Experiência direta no alinhamento entre engenharia, CEO e parceiros comerciais</td>
+                        <td class="ok">Atende</td>
+                    </tr>
+                    <tr>
+                        <td>Gestão financeira e modelagem de investimento</td>
+                        <td>Noção base de equity e cap table; aprofundamento em curso</td>
+                        <td class="gap">Em progresso</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
 
-<!-- ══════════════════════════════════════════════
+        <!-- ══════════════════════════════════════════════
      PÁG 4 — HIPÓTESES DE DESENVOLVIMENTO
 ══════════════════════════════════════════════ -->
-<section id="p4">
-  <span class="section-label">Página 4</span>
-  <h2 class="st">Hipóteses de Desenvolvimento</h2>
+        <section id="p4">
+            <span class="section-label">Página 4</span>
+            <h2 class="st">Hipóteses de Desenvolvimento</h2>
 
-  <p>Apostas conscientes sobre os caminhos de crescimento profissional e pessoal. Não são certezas — são direções com as quais me comprometo e sobre as quais monitoro o progresso ativamente.</p>
+            <p>Apostas conscientes sobre os caminhos de crescimento profissional e pessoal. Não são certezas — são
+                direções com as quais me comprometo e sobre as quais monitoro o progresso ativamente.</p>
 
-  <div class="roadmap" style="margin-top:24px;">
-    <div class="roadmap-col">
-      <div class="col-hd">Curto Prazo · 2026</div>
-      <ul>
-        <li>Estabilizar infraestrutura nativa do Movza AI pós-migração</li>
-        <li>Consolidar operação do DogShip com primeiros parceiros</li>
-        <li>Atingir 50% de adoção de tutores nas unidades parceiras</li>
-        <li>Concluir graduação em ADS na Cesar School</li>
-        <li>Executar intercâmbio de imersão (jun–ago/2026)</li>
-      </ul>
-    </div>
-    <div class="roadmap-col">
-      <div class="col-hd">Médio Prazo · 2026–2027</div>
-      <ul>
-        <li>Expandir DogShip para novas cidades e parceiros</li>
-        <li>Atingir fluência oral em inglês para pitch e negociação</li>
-        <li>Preparar materiais para captação de investimento</li>
-        <li>Construir rede internacional no ecossistema de startups</li>
-        <li>Aprofundar gestão financeira e modelagem de cap table</li>
-      </ul>
-    </div>
-    <div class="roadmap-col">
-      <div class="col-hd">Longo Prazo · 2028+</div>
-      <ul>
-        <li>Posicionar DogShip e Movza AI para rodadas robustas</li>
-        <li>Consolidar como CTO referência em criação e escala de produtos</li>
-        <li>Internacionalizar ao menos uma das plataformas</li>
-        <li>Contribuir com o ecossistema como mentor e angel investor</li>
-      </ul>
-    </div>
-  </div>
+            <div class="roadmap" style="margin-top:24px;">
+                <div class="roadmap-col">
+                    <div class="col-hd">Curto Prazo · 2026</div>
+                    <ul>
+                        <li>Estabilizar infraestrutura nativa do Movza AI pós-migração</li>
+                        <li>Consolidar operação do DogShip com primeiros parceiros</li>
+                        <li>Atingir 50% de adoção de tutores nas unidades parceiras</li>
+                        <li>Concluir graduação em ADS na Cesar School</li>
+                        <li>Executar intercâmbio de imersão (jun–ago/2026)</li>
+                    </ul>
+                </div>
+                <div class="roadmap-col">
+                    <div class="col-hd">Médio Prazo · 2026–2027</div>
+                    <ul>
+                        <li>Expandir DogShip para novas cidades e parceiros</li>
+                        <li>Atingir fluência oral em inglês para pitch e negociação</li>
+                        <li>Preparar materiais para captação de investimento</li>
+                        <li>Construir rede internacional no ecossistema de startups</li>
+                        <li>Aprofundar gestão financeira e modelagem de cap table</li>
+                    </ul>
+                </div>
+                <div class="roadmap-col">
+                    <div class="col-hd">Longo Prazo · 2028+</div>
+                    <ul>
+                        <li>Posicionar DogShip e Movza AI para rodadas robustas</li>
+                        <li>Consolidar como CTO referência em criação e escala de produtos</li>
+                        <li>Internacionalizar ao menos uma das plataformas</li>
+                        <li>Contribuir com o ecossistema como mentor e angel investor</li>
+                    </ul>
+                </div>
+            </div>
 
-  <h3 class="sub">Plano Prático de Execução</h3>
-  <ul>
-    <li><strong>Inglês:</strong> prática semanal com mock interviews, shadowing de podcasts técnicos e sessões de conversação com falantes nativos</li>
-    <li><strong>Metodologias ágeis:</strong> sprints quinzenais com o time DogShip, com retrospectivas documentadas para identificar padrões de bloqueio</li>
-    <li><strong>AWS e cloud:</strong> aprofundamento em observabilidade (CloudWatch), segurança (IAM, VPC) e otimização de custo</li>
-    <li><strong>Negócios:</strong> leitura de referências sobre gestão de startups, modelagem financeira e estratégia de go-to-market para mercados internacionais</li>
-  </ul>
-</section>
+            <h3 class="sub">Plano Prático de Execução</h3>
+            <ul>
+                <li><strong>Inglês:</strong> prática semanal com mock interviews, shadowing de podcasts técnicos e
+                    sessões de conversação com falantes nativos</li>
+                <li><strong>Metodologias ágeis:</strong> sprints quinzenais com o time DogShip, com retrospectivas
+                    documentadas para identificar padrões de bloqueio</li>
+                <li><strong>AWS e cloud:</strong> aprofundamento em observabilidade (CloudWatch), segurança (IAM, VPC) e
+                    otimização de custo</li>
+                <li><strong>Negócios:</strong> leitura de referências sobre gestão de startups, modelagem financeira e
+                    estratégia de go-to-market para mercados internacionais</li>
+            </ul>
+        </section>
 
-<!-- ══════════════════════════════════════════════
+        <!-- ══════════════════════════════════════════════
      PÁG 5 — EXPERIMENTAÇÃO PRÁTICA
 ══════════════════════════════════════════════ -->
-<section id="p5">
-  <span class="section-label">Página 5</span>
-  <h2 class="st">Experimentação Prática</h2>
+        <section id="p5">
+            <span class="section-label">Página 5</span>
+            <h2 class="st">Experimentação Prática</h2>
 
-  <div class="highlight">
-    <p><strong>Projeto central deste semestre:</strong> A DogShip não é um projeto simulado — é uma empresa real com parceiros ativos, time técnico e desafios genuínos de produto, operação e crescimento. Toda a experimentação prática deste dossiê aconteceu nesse contexto.</p>
-  </div>
+            <div class="highlight">
+                <p><strong>Projeto central deste semestre:</strong> A DogShip não é um projeto simulado — é uma empresa
+                    real com parceiros ativos, time técnico e desafios genuínos de produto, operação e crescimento. Toda
+                    a experimentação prática deste dossiê aconteceu nesse contexto.</p>
+            </div>
 
-  <h3 class="sub">Papel e Entregas no Semestre</h3>
-  <ul>
-    <li><strong>Arquitetura de infraestrutura:</strong> definição da stack completa — banco relacional no AWS RDS, armazenamento de mídia no S3, funções serverless com Lambda e deploy de API no EC2</li>
-    <li><strong>Estruturação de equity:</strong> condução das discussões e formalização da distribuição de participação societária entre os co-fundadores</li>
-    <li><strong>Liderança de sprints:</strong> planejamento e acompanhamento de ciclos de entrega com o time — definição de escopo, critérios de aceite e revisão de código</li>
-    <li><strong>Acompanhamento de métricas:</strong> monitoramento de adoção da plataforma pelos parceiros e tutores com dashboards semanais</li>
-    <li><strong>Alinhamento técnico-comercial:</strong> participação nas decisões de produto com o CEO, garantindo que compromissos com parceiros fossem tecnicamente viáveis nos prazos acordados</li>
-  </ul>
+            <h3 class="sub">Papel e Entregas no Semestre</h3>
+            <ul>
+                <li><strong>Arquitetura de infraestrutura:</strong> definição da stack completa — banco relacional no
+                    AWS RDS, armazenamento de mídia no S3, funções serverless com Lambda e deploy de API no EC2</li>
+                <li><strong>Estruturação de equity:</strong> condução das discussões e formalização da distribuição de
+                    participação societária entre os co-fundadores</li>
+                <li><strong>Liderança de sprints:</strong> planejamento e acompanhamento de ciclos de entrega com o time
+                    — definição de escopo, critérios de aceite e revisão de código</li>
+                <li><strong>Acompanhamento de métricas:</strong> monitoramento de adoção da plataforma pelos parceiros e
+                    tutores com dashboards semanais</li>
+                <li><strong>Alinhamento técnico-comercial:</strong> participação nas decisões de produto com o CEO,
+                    garantindo que compromissos com parceiros fossem tecnicamente viáveis nos prazos acordados</li>
+            </ul>
 
-  <h3 class="sub">Principais Desafios Enfrentados</h3>
-  <div class="two-col">
-    <div class="card">
-      <h4>Gargalo técnico-comercial</h4>
-      <p>Em momentos de aceleração comercial, compromissos com parceiros eram feitos sem consulta ao time técnico, gerando expectativas incompatíveis com o prazo real.</p>
-      <p style="margin-top:8px;"><strong>Solução:</strong> toda nova feature ou prazo passou a exigir validação técnica antes de ser comunicada ao parceiro.</p>
-    </div>
-    <div class="card">
-      <h4>Centralização de decisões no CTO</h4>
-      <p>Decisões técnicas rotineiras chegavam até mim por excesso de centralização, travando o ritmo do time em tarefas que poderiam ser resolvidas com autonomia.</p>
-      <p style="margin-top:8px;"><strong>Solução:</strong> documentação de diretrizes técnicas e "ownership" claro por domínio para cada desenvolvedor.</p>
-    </div>
-  </div>
+            <h3 class="sub">Principais Desafios Enfrentados</h3>
+            <div class="two-col">
+                <div class="card">
+                    <h4>Gargalo técnico-comercial</h4>
+                    <p>Em momentos de aceleração comercial, compromissos com parceiros eram feitos sem consulta ao time
+                        técnico, gerando expectativas incompatíveis com o prazo real.</p>
+                    <p style="margin-top:8px;"><strong>Solução:</strong> toda nova feature ou prazo passou a exigir
+                        validação técnica antes de ser comunicada ao parceiro.</p>
+                </div>
+                <div class="card">
+                    <h4>Centralização de decisões no CTO</h4>
+                    <p>Decisões técnicas rotineiras chegavam até mim por excesso de centralização, travando o ritmo do
+                        time em tarefas que poderiam ser resolvidas com autonomia.</p>
+                    <p style="margin-top:8px;"><strong>Solução:</strong> documentação de diretrizes técnicas e
+                        "ownership" claro por domínio para cada desenvolvedor.</p>
+                </div>
+            </div>
 
-  <h3 class="sub">Reflexões sobre Soft Skills em Ação</h3>
-  <ul>
-    <li><strong>Accountability:</strong> assumir publicamente os prazos técnicos e comunicar proativamente quando algo estava em risco — antes que virasse problema para o time ou para os parceiros</li>
-    <li><strong>Pensamento sistêmico:</strong> uma decisão de banco tomada sem considerar o padrão de acesso das queries custou refatoração posterior — reforçou a importância de pensar em como cada camada afeta as outras antes de implementar</li>
-    <li><strong>Delegação:</strong> aprender que delegar não é perder controle, mas criar sistemas de visibilidade — o maior avanço do semestre foi entender a diferença entre os dois</li>
-  </ul>
-</section>
+            <h3 class="sub">Reflexões sobre Soft Skills em Ação</h3>
+            <ul>
+                <li><strong>Accountability:</strong> assumir publicamente os prazos técnicos e comunicar proativamente
+                    quando algo estava em risco — antes que virasse problema para o time ou para os parceiros</li>
+                <li><strong>Pensamento sistêmico:</strong> uma decisão de banco tomada sem considerar o padrão de acesso
+                    das queries custou refatoração posterior — reforçou a importância de pensar em como cada camada
+                    afeta as outras antes de implementar</li>
+                <li><strong>Delegação:</strong> aprender que delegar não é perder controle, mas criar sistemas de
+                    visibilidade — o maior avanço do semestre foi entender a diferença entre os dois</li>
+            </ul>
+        </section>
 
-<!-- ══════════════════════════════════════════════
+        <!-- ══════════════════════════════════════════════
      PÁG 6 — EVIDÊNCIAS E APRENDIZADOS
 ══════════════════════════════════════════════ -->
-<section id="p6">
-  <span class="section-label">Página 6</span>
-  <h2 class="st">Evidências e Aprendizados</h2>
+        <section id="p6">
+            <span class="section-label">Página 6</span>
+            <h2 class="st">Evidências e Aprendizados</h2>
 
-  <!-- Evidência 1 — Movza AI -->
-  <div class="evidence">
-    <div class="ev-type">Evidência 1 · Código &amp; Repositório</div>
-    <h4>Migração Movza AI — Commit no GitHub</h4>
-    <div class="ev-imgs">
-      <img src="images/movza/image.png" alt="Commit da migração do Movza AI no GitHub" />
-    </div>
-    <p><strong>O que é:</strong> Commit registrado no repositório <code>astra-studio-brazil/movza-ia</code> documentando a feature que melhorou o rastreamento de workout, chat UI e navegação por sidebar — parte da fase pós-migração do FlutterFlow para Flutter high-code.</p>
-    <p><strong>Minha participação:</strong> Planejamento da estratégia de migração, definição do escopo de reescrita, revisão de código e validação final em dispositivos reais.</p>
-    <p><strong>Aprendizado:</strong> Plataformas low-code criam dependências ocultas que só ficam visíveis no momento da migração. Documentar o comportamento esperado <em>antes</em> de migrar é o que separa uma migração tranquila de uma caótica.</p>
-  </div>
+            <!-- Evidência 1 — Movza AI -->
+            <div class="evidence">
+                <div class="ev-type">Evidência 1 · Código &amp; Repositório</div>
+                <h4>Migração Movza AI — Commit no GitHub</h4>
+                <div class="ev-imgs">
+                    <img src="images/movza/image.png" alt="Commit da migração do Movza AI no GitHub" />
+                </div>
+                <p><strong>O que é:</strong> Commit registrado no repositório <code>astra-studio-brazil/movza-ia</code>
+                    documentando a feature que melhorou o rastreamento de workout, chat UI e navegação por sidebar —
+                    parte da fase pós-migração do FlutterFlow para Flutter high-code.</p>
+                <p><strong>Minha participação:</strong> Planejamento da estratégia de migração, definição do escopo de
+                    reescrita, revisão de código e validação final em dispositivos reais.</p>
+                <p><strong>Aprendizado:</strong> Plataformas low-code criam dependências ocultas que só ficam visíveis
+                    no momento da migração. Documentar o comportamento esperado <em>antes</em> de migrar é o que separa
+                    uma migração tranquila de uma caótica.</p>
+            </div>
 
-  <!-- Evidência 2 — DogShip Sprint -->
-  <div class="evidence">
-    <div class="ev-type">Evidência 2 · Gestão de Projeto</div>
-    <h4>Quadro de Sprint e Planejamento — DogShip</h4>
-    <div class="ev-imgs two">
-      <img src="images/dogship/image.png" alt="Quadro Kanban no Jira — DogShip" />
-      <img src="images/dogship/image copy.png" alt="Mapa de planejamento 30/03 → 10/04 — DogShip" />
-    </div>
-    <p><strong>O que é:</strong> À esquerda, o quadro Kanban no Jira com tasks em andamento — incluindo endpoints de pagamento e módulo de métricas. À direita, o mapa de planejamento do ciclo 30/03 → 10/04 com distribuição de entregas por membro do time.</p>
-    <p><strong>Minha participação:</strong> Facilitação do planejamento de sprint, definição de critérios de aceite para cada task e acompanhamento diário do progresso.</p>
-    <p><strong>Aprendizado:</strong> Tasks sem critério de aceite explícito geram interpretações diferentes entre quem cria e quem executa. Passei a escrever o "definition of done" antes de iniciar qualquer sprint.</p>
-  </div>
+            <!-- Evidência 2 — DogShip Sprint -->
+            <div class="evidence">
+                <div class="ev-type">Evidência 2 · Gestão de Projeto</div>
+                <h4>Quadro de Sprint e Planejamento — DogShip</h4>
+                <div class="ev-imgs two">
+                    <img src="images/dogship/image.png" alt="Quadro Kanban no Jira — DogShip" />
+                    <img src="images/dogship/image copy.png" alt="Mapa de planejamento 30/03 → 10/04 — DogShip" />
+                </div>
+                <p><strong>O que é:</strong> À esquerda, o quadro Kanban no Jira com tasks em andamento — incluindo
+                    endpoints de pagamento e módulo de métricas. À direita, o mapa de planejamento do ciclo 30/03 →
+                    10/04 com distribuição de entregas por membro do time.</p>
+                <p><strong>Minha participação:</strong> Facilitação do planejamento de sprint, definição de critérios de
+                    aceite para cada task e acompanhamento diário do progresso.</p>
+                <p><strong>Aprendizado:</strong> Tasks sem critério de aceite explícito geram interpretações diferentes
+                    entre quem cria e quem executa. Passei a escrever o "definition of done" antes de iniciar qualquer
+                    sprint.</p>
+            </div>
 
-  <!-- Evidência 3 — Banco de Dados -->
-  <div class="evidence">
-    <div class="ev-type">Evidência 3 · Arquitetura &amp; Banco de Dados</div>
-    <h4>Modelagem e Estrutura do Banco — DogShip</h4>
-    <div class="ev-imgs two">
-      <img src="images/banco/image.png" alt="Dados do banco DogShip no DataGrip" />
-      <img src="images/banco/image copy.png" alt="Schema visualizer do banco DogShip no Supabase" />
-    </div>
-    <p><strong>O que é:</strong> À esquerda, a visualização dos dados reais do banco no DataGrip — com tabelas de usuários, beacons e leituras de temperatura. À direita, o schema visualizer do Supabase mostrando a estrutura relacional das entidades do sistema.</p>
-    <p><strong>Minha participação:</strong> Modelagem de entidades, definição de relacionamentos e implementação no AWS RDS com PostgreSQL via Supabase.</p>
-    <p><strong>Aprendizado:</strong> Decisões de normalização tomadas sem pensar nos padrões reais de leitura resultaram em queries pesadas depois. Aprendi a projetar o schema a partir das queries mais frequentes, não apenas da estrutura lógica dos dados.</p>
-  </div>
+            <!-- Evidência 3 — Banco de Dados -->
+            <div class="evidence">
+                <div class="ev-type">Evidência 3 · Arquitetura &amp; Banco de Dados</div>
+                <h4>Modelagem e Estrutura do Banco — DogShip</h4>
+                <div class="ev-imgs two">
+                    <img src="images/banco/image.png" alt="Dados do banco DogShip no DataGrip" />
+                    <img src="images/banco/image copy.png" alt="Schema visualizer do banco DogShip no Supabase" />
+                </div>
+                <p><strong>O que é:</strong> À esquerda, a visualização dos dados reais do banco no DataGrip — com
+                    tabelas de usuários, beacons e leituras de temperatura. À direita, o schema visualizer do Supabase
+                    mostrando a estrutura relacional das entidades do sistema.</p>
+                <p><strong>Minha participação:</strong> Modelagem de entidades, definição de relacionamentos e
+                    implementação no AWS RDS com PostgreSQL via Supabase.</p>
+                <p><strong>Aprendizado:</strong> Decisões de normalização tomadas sem pensar nos padrões reais de
+                    leitura resultaram em queries pesadas depois. Aprendi a projetar o schema a partir das queries mais
+                    frequentes, não apenas da estrutura lógica dos dados.</p>
+            </div>
 
-  <!-- Evidência 4 — Inglês -->
-  <div class="evidence">
-    <div class="ev-type">Evidência 4 · Desenvolvimento Pessoal</div>
-    <h4>Aulas de Inglês — Prática de Comunicação Profissional</h4>
-    <div class="ev-imgs">
-      <img src="images/ingles_aulas/image.png" alt="Aula ao vivo de inglês com professoras" />
-    </div>
-    <p><strong>O que é:</strong> Registro de aula ao vivo de inglês com professoras nativas, no formato de conversação e simulação de contextos profissionais — visível o nome "DogShip" aberto em segundo plano, evidenciando que o conteúdo abordava o pitch da startup.</p>
-    <p><strong>Minha participação:</strong> Sessões regulares de prática oral com foco em vocabulário de negócios, apresentação de produtos e comunicação em contextos profissionais internacionais.</p>
-    <p><strong>Aprendizado:</strong> Há uma diferença grande entre inglês técnico passivo (ler documentação) e inglês profissional ativo (explicar decisões de arquitetura, convencer investidores). O segundo precisa de prática deliberada e específica — e é exatamente o que essas aulas desenvolvem.</p>
-  </div>
+            <!-- Evidência 4 — Inglês -->
+            <div class="evidence">
+                <div class="ev-type">Evidência 4 · Desenvolvimento Pessoal</div>
+                <h4>Aulas de Inglês — Prática de Comunicação Profissional</h4>
+                <div class="ev-imgs">
+                    <img src="images/ingles_aulas/image.png" alt="Aula ao vivo de inglês com professoras" />
+                </div>
+                <p><strong>O que é:</strong> Registro de aula ao vivo de inglês com professoras nativas, no formato de
+                    conversação e simulação de contextos profissionais — visível o nome "DogShip" aberto em segundo
+                    plano, evidenciando que o conteúdo abordava o pitch da startup.</p>
+                <p><strong>Minha participação:</strong> Sessões regulares de prática oral com foco em vocabulário de
+                    negócios, apresentação de produtos e comunicação em contextos profissionais internacionais.</p>
+                <p><strong>Aprendizado:</strong> Há uma diferença grande entre inglês técnico passivo (ler documentação)
+                    e inglês profissional ativo (explicar decisões de arquitetura, convencer investidores). O segundo
+                    precisa de prática deliberada e específica — e é exatamente o que essas aulas desenvolvem.</p>
+            </div>
 
-  <!-- Evidência 5 — Canvas / Anotações -->
-  <div class="evidence">
-    <div class="ev-type">Evidência 5 · Planejamento &amp; Estudos</div>
-    <h4>Anotações de Estudo e Planejamento</h4>
-    <div class="ev-imgs">
-      <img src="images/canvas/image.png" alt="Caderno com anotações de estudo e planejamento" />
-    </div>
-    <p><strong>O que é:</strong> Caderno com anotações à mão de sessões de estudo — estruturas de dados, grafos e raciocínio lógico aplicado ao planejamento técnico de features. Prática de pensar "no papel" antes de implementar.</p>
-    <p><strong>Minha participação:</strong> Rotina pessoal de estudo e planejamento fora do computador — hábito cultivado para organizar o pensamento antes de abrir o editor.</p>
-    <p><strong>Aprendizado:</strong> Projetar soluções à mão antes de codar reduz o retrabalho. O processo de escrever força a clareza que a tela não exige — se não consegue explicar no papel, o entendimento ainda não é profundo o suficiente.</p>
-  </div>
-</section>
+            <!-- Evidência 5 — Canvas / Anotações -->
+            <div class="evidence">
+                <div class="ev-type">Evidência 5 · Planejamento &amp; Estudos</div>
+                <h4>Anotações de Estudo e Planejamento</h4>
+                <div class="ev-imgs">
+                    <img src="images/canvas/image.png" alt="Caderno com anotações de estudo e planejamento" />
+                </div>
+                <p><strong>O que é:</strong> Caderno com anotações à mão de sessões de estudo — estruturas de dados,
+                    grafos e raciocínio lógico aplicado ao planejamento técnico de features. Prática de pensar "no
+                    papel" antes de implementar.</p>
+                <p><strong>Minha participação:</strong> Rotina pessoal de estudo e planejamento fora do computador —
+                    hábito cultivado para organizar o pensamento antes de abrir o editor.</p>
+                <p><strong>Aprendizado:</strong> Projetar soluções à mão antes de codar reduz o retrabalho. O processo
+                    de escrever força a clareza que a tela não exige — se não consegue explicar no papel, o entendimento
+                    ainda não é profundo o suficiente.</p>
+            </div>
+        </section>
 
-<!-- ══════════════════════════════════════════════
+        <!-- ══════════════════════════════════════════════
      PÁG 7 — PERCURSO ACADÊMICO
 ══════════════════════════════════════════════ -->
-<section id="p7">
-  <span class="section-label">Página 7</span>
-  <h2 class="st">Projetos e Percurso Acadêmico</h2>
+        <section id="p7">
+            <span class="section-label">Página 7</span>
+            <h2 class="st">Projetos e Percurso Acadêmico</h2>
 
-  <h3 class="sub">Linha do Tempo — Cesar School (ADS)</h3>
-  <div class="timeline">
-    <div class="tl-item">
-      <div class="tl-date">2022 — Início da graduação</div>
-      <h4>Fundamentos de Programação &amp; Engenharia de Software</h4>
-      <p>Lógica de programação, estruturas de dados, banco de dados relacionais, versionamento com Git e primeiros projetos em equipe. Base que sustenta todas as decisões técnicas tomadas desde então.</p>
-    </div>
-    <div class="tl-item">
-      <div class="tl-date">2023 — Períodos intermediários</div>
-      <h4>Desenvolvimento Web, Mobile e Sistemas Distribuídos</h4>
-      <p>Aprofundamento em desenvolvimento frontend e backend, introdução ao mobile com Flutter, APIs REST e metodologias ágeis (Scrum). Primeiro contato com arquitetura de sistemas distribuídos.</p>
-    </div>
-    <div class="tl-item">
-      <div class="tl-date">2024 — Maracatronics</div>
-      <h4>Projeto Acadêmico Colaborativo</h4>
-      <p>Participação no Maracatronics com equipe multidisciplinar. Exercício de revisão de código por pares, integração contínua e entrega iterativa em ambiente acadêmico controlado.</p>
-    </div>
-    <div class="tl-item">
-      <div class="tl-date">2024–2025 — Digix</div>
-      <h4>Primeira Experiência Profissional Formal</h4>
-      <p>Atuação como desenvolvedor na Digix. Exposição ao ambiente corporativo, processos de desenvolvimento em escala e trabalho com sistemas estabelecidos em produção.</p>
-    </div>
-    <div class="tl-item">
-      <div class="tl-date">2025 — Fundação das Startups</div>
-      <h4>DogShip &amp; Movza AI — Em Paralelo à Graduação</h4>
-      <p>Co-fundação da DogShip e início do desenvolvimento do Movza AI em paralelo ao trabalho na Digix e à graduação. Formação do time técnico e primeiras versões dos produtos em produção.</p>
-    </div>
-    <div class="tl-item">
-      <div class="tl-date">Março 2026 — Transição completa</div>
-      <h4>Saída da Digix — Foco Integral no Empreendedorismo</h4>
-      <p>Desligamento planejado para dedicação exclusiva às startups. Decisão fundamentada na maturidade dos produtos e na consciência de que crescimento acelerado exigia presença integral do CTO.</p>
-    </div>
-    <div class="tl-item">
-      <div class="tl-date">Abril 2026 — Marco técnico</div>
-      <h4>Migração High-Code do Movza AI Concluída</h4>
-      <p>Conclusão da migração de FlutterFlow para Flutter nativo. Marco que demonstra maturidade para conduzir projetos de refatoração em larga escala com zero downtime.</p>
-    </div>
-    <div class="tl-item">
-      <div class="tl-date">2026 — Conclusão</div>
-      <h4>Formatura em ADS — Cesar School</h4>
-      <p>Conclusão da graduação com dois produtos em produção, um time liderado e experiência real de fundador. O diploma encerra um ciclo; os produtos abrem o próximo.</p>
-    </div>
-  </div>
+            <h3 class="sub">Linha do Tempo — Cesar School (ADS)</h3>
+            <div class="timeline">
+                <div class="tl-item">
+                    <div class="tl-date">2022 — Maracatronics</div>
+                    <h4>Projeto Colaborativo de Robótica</h4>
+                    <p>Participação no Maracatronics com equipe multidisciplinar. Exercício de revisão de código por
+                        pares, integração contínua e entrega iterativa — primeiro contato real com desenvolvimento
+                        colaborativo antes da graduação.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-date">2024 — Início da graduação</div>
+                    <h4>Fundamentos de Programação &amp; Engenharia de Software — Cesar School</h4>
+                    <p>Lógica de programação, estruturas de dados, banco de dados relacionais, versionamento com Git e
+                        primeiros projetos em equipe. Base que sustenta todas as decisões técnicas tomadas desde então.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-date">2024–2026 — Digix</div>
+                    <h4>Primeira Experiência Profissional Formal</h4>
+                    <p>Atuação como desenvolvedor na Digix em paralelo à graduação. Exposição ao ambiente corporativo,
+                        processos de desenvolvimento em escala e trabalho com sistemas estabelecidos em produção.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-date">2025 — Períodos intermediários</div>
+                    <h4>Desenvolvimento Web, Mobile e Sistemas Distribuídos</h4>
+                    <p>Aprofundamento em desenvolvimento frontend e backend, introdução ao mobile com Flutter, APIs REST
+                        e metodologias ágeis (Scrum). Primeiro contato formal com arquitetura de sistemas distribuídos.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-date">2025 — Fundação das Startups</div>
+                    <h4>DogShip &amp; Movza AI — Em Paralelo à Graduação</h4>
+                    <p>Co-fundação da DogShip e início do desenvolvimento do Movza AI em paralelo ao trabalho na Digix e
+                        à graduação. Formação do time técnico e primeiras versões dos produtos em produção.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-date">Março 2026 — Transição completa</div>
+                    <h4>Saída da Digix — Foco Integral no Empreendedorismo</h4>
+                    <p>Desligamento planejado para dedicação exclusiva às startups. Decisão fundamentada na maturidade
+                        dos produtos e na consciência de que crescimento acelerado exigia presença integral do CTO.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-date">Abril 2026 — Marco técnico</div>
+                    <h4>Migração High-Code do Movza AI Concluída</h4>
+                    <p>Conclusão da migração de FlutterFlow para Flutter nativo. Marco que demonstra maturidade para
+                        conduzir projetos de refatoração em larga escala com zero downtime.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-date">2026 — Conclusão</div>
+                    <h4>Formatura em ADS — Cesar School</h4>
+                    <p>Conclusão da graduação com dois produtos em produção, um time liderado e experiência real de
+                        fundador. O diploma encerra um ciclo; os produtos abrem o próximo.</p>
+                </div>
+            </div>
 
-  <h3 class="sub">Da Academia ao Mercado Real</h3>
-  <p>
-    A transição entre projetos acadêmicos e sistemas para o mercado não foi abrupta — foi gradual e construída
-    sobre fundamentos adquiridos na Cesar School. Disciplinas de banco de dados informaram as escolhas de schema
-    da DogShip. Aulas de sistemas distribuídos justificaram o uso de funções Lambda para processamento assíncrono.
-    A metodologia ágil aprendida em sala virou o processo real de trabalho do time.
-  </p>
-  <p>
-    O diferencial foi aplicar o conhecimento <em>antes</em> de terminar o curso. Isso criou um ciclo virtuoso:
-    problemas reais exigiam aprendizado imediato, que voltava para o produto como melhoria concreta.
-  </p>
-</section>
+            <h3 class="sub">Da Academia ao Mercado Real</h3>
+            <p>
+                A transição entre projetos acadêmicos e sistemas para o mercado não foi abrupta — foi gradual e
+                construída
+                sobre fundamentos adquiridos na Cesar School. Disciplinas de banco de dados informaram as escolhas de
+                schema
+                da DogShip. Aulas de sistemas distribuídos justificaram o uso de funções Lambda para processamento
+                assíncrono.
+                A metodologia ágil aprendida em sala virou o processo real de trabalho do time.
+            </p>
+            <p>
+                O diferencial foi aplicar o conhecimento <em>antes</em> de terminar o curso. Isso criou um ciclo
+                virtuoso:
+                problemas reais exigiam aprendizado imediato, que voltava para o produto como melhoria concreta.
+            </p>
+        </section>
 
-<!-- ══════════════════════════════════════════════
+        <!-- ══════════════════════════════════════════════
      PÁG 8 — PLANEJAMENTO PÓS-FACULDADE
 ══════════════════════════════════════════════ -->
-<section id="p8">
-  <span class="section-label">Página 8</span>
-  <h2 class="st">Planejamento Pós-Faculdade</h2>
+        <section id="p8">
+            <span class="section-label">Página 8</span>
+            <h2 class="st">Planejamento Pós-Faculdade</h2>
 
-  <p>Diferente da maioria dos formandos, o planejamento pós-graduação não inclui busca por emprego convencional. A aposta está no empreendedorismo em tempo integral, com internacionalização como vetor estratégico de crescimento.</p>
+            <p>Diferente da maioria dos formandos, o planejamento pós-graduação não inclui busca por emprego
+                convencional. A aposta está no empreendedorismo em tempo integral, com internacionalização como vetor
+                estratégico de crescimento.</p>
 
-  <div class="two-col" style="margin-top:20px;">
-    <div class="card">
-      <h4>Empreendedorismo Integral</h4>
-      <div class="card-meta">Caminho principal</div>
-      <p>Dedicação exclusiva a DogShip e Movza AI, com foco em tração comercial, estruturação do time e preparação para captação de investimento. Objetivo: transformar ambas em empresas com receita recorrente e investidores formais até 2027.</p>
-    </div>
-    <div class="card">
-      <h4>Internacionalização</h4>
-      <div class="card-meta">Vetor de crescimento</div>
-      <p>Intercâmbio de junho a agosto de 2026 como imersão em idioma e construção de rede internacional. Visão de longo prazo inclui expansão de ao menos uma das plataformas para mercados fora do Brasil.</p>
-    </div>
-  </div>
+            <div class="two-col" style="margin-top:20px;">
+                <div class="card">
+                    <h4>Empreendedorismo Integral</h4>
+                    <div class="card-meta">Caminho principal</div>
+                    <p>Dedicação exclusiva a DogShip e Movza AI, com foco em tração comercial, estruturação do time e
+                        preparação para captação de investimento. Objetivo: transformar ambas em empresas com receita
+                        recorrente e investidores formais até 2027.</p>
+                </div>
+                <div class="card">
+                    <h4>Internacionalização</h4>
+                    <div class="card-meta">Vetor de crescimento</div>
+                    <p>Intercâmbio de junho a agosto de 2026 como imersão em idioma e construção de rede internacional.
+                        Visão de longo prazo inclui expansão de ao menos uma das plataformas para mercados fora do
+                        Brasil.</p>
+                </div>
+            </div>
 
-  <h3 class="sub">Ações Programadas</h3>
-  <div class="timeline">
-    <div class="tl-item">
-      <div class="tl-date">Junho 2026</div>
-      <h4>Intercâmbio de Imersão em Inglês</h4>
-      <p>Programa de imersão com foco em comunicação profissional, pitch e networking internacional. Período: junho a agosto de 2026.</p>
-    </div>
-    <div class="tl-item">
-      <div class="tl-date">2º semestre 2026</div>
-      <h4>Tração Comercial Massiva — DogShip</h4>
-      <p>Expansão para novos parceiros, campanhas de adoção com tutores e consolidação das métricas necessárias para apresentar a investidores.</p>
-    </div>
-    <div class="tl-item">
-      <div class="tl-date">2026–2027</div>
-      <h4>Preparação para Captação de Investimento</h4>
-      <p>Elaboração de pitch deck, modelagem financeira, valuation e abordagem de investidores-anjo e seed funds do ecossistema nacional e internacional.</p>
-    </div>
-  </div>
+            <h3 class="sub">Ações Programadas</h3>
+            <div class="timeline">
+                <div class="tl-item">
+                    <div class="tl-date">Junho 2026</div>
+                    <h4>Intercâmbio de Imersão em Inglês</h4>
+                    <p>Programa de imersão com foco em comunicação profissional, pitch e networking internacional.
+                        Período: junho a agosto de 2026.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-date">2º semestre 2026</div>
+                    <h4>Tração Comercial Massiva — DogShip</h4>
+                    <p>Expansão para novos parceiros, campanhas de adoção com tutores e consolidação das métricas
+                        necessárias para apresentar a investidores.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-date">2026–2027</div>
+                    <h4>Preparação para Captação de Investimento</h4>
+                    <p>Elaboração de pitch deck, modelagem financeira, valuation e abordagem de investidores-anjo e seed
+                        funds do ecossistema nacional e internacional.</p>
+                </div>
+            </div>
 
-  <h3 class="sub">Habilidades Prioritárias a Desenvolver</h3>
-  <ul>
-    <li><strong>Inglês para negócios:</strong> pitch, negociação de termos e apresentação de métricas a investidores internacionais</li>
-    <li><strong>Modelagem financeira:</strong> cap table, projeções de receita, unit economics (CAC, LTV, churn)</li>
-    <li><strong>Go-to-market:</strong> playbook de expansão para novas praças e potencial internacionalização</li>
-    <li><strong>Liderança em escala:</strong> contratação, onboarding e gestão de pessoas à medida que o time crescer</li>
-  </ul>
-</section>
+            <h3 class="sub">Habilidades Prioritárias a Desenvolver</h3>
+            <ul>
+                <li><strong>Inglês para negócios:</strong> pitch, negociação de termos e apresentação de métricas a
+                    investidores internacionais</li>
+                <li><strong>Modelagem financeira:</strong> cap table, projeções de receita, unit economics (CAC, LTV,
+                    churn)</li>
+                <li><strong>Go-to-market:</strong> playbook de expansão para novas praças e potencial
+                    internacionalização</li>
+                <li><strong>Liderança em escala:</strong> contratação, onboarding e gestão de pessoas à medida que o
+                    time crescer</li>
+            </ul>
+        </section>
 
-<!-- ══════════════════════════════════════════════
+        <!-- ══════════════════════════════════════════════
      PÁG 9 — SÍNTESE FINAL
 ══════════════════════════════════════════════ -->
-<section id="p9">
-  <span class="section-label">Página 9</span>
-  <h2 class="st">Síntese Final</h2>
+        <section id="p9">
+            <span class="section-label">Página 9</span>
+            <h2 class="st">Síntese Final</h2>
 
-  <h3 class="sub">Início vs. Fim do Semestre</h3>
-  <div class="ba-grid">
-    <div class="ba-card">
-      <div class="ba-label">Início do semestre</div>
-      <h4>Três frentes, pouco foco</h4>
-      <p>Acumulava simultaneamente CLT na Digix, desenvolvimento das startups e graduação. A dispersão tornava difícil avançar com consistência em qualquer frente. O modelo era reativo — apagando incêndios em vez de construir com direção.</p>
-    </div>
-    <div class="ba-card">
-      <div class="ba-label">Fim do semestre</div>
-      <h4>Foco como vantagem competitiva</h4>
-      <p>Com a saída da Digix e dedicação integral às startups, o ritmo de entrega aumentou, o time ganhou direção clara e as decisões estratégicas pararam de ser postergadas. O amadurecimento mais profundo foi entender que foco não é limitação — é alavanca.</p>
-    </div>
-  </div>
+            <h3 class="sub">Início vs. Fim do Semestre</h3>
+            <div class="ba-grid">
+                <div class="ba-card">
+                    <div class="ba-label">Início do semestre</div>
+                    <h4>Três frentes, pouco foco</h4>
+                    <p>Acumulava simultaneamente CLT na Digix, desenvolvimento das startups e graduação. A dispersão
+                        tornava difícil avançar com consistência em qualquer frente. O modelo era reativo — apagando
+                        incêndios em vez de construir com direção.</p>
+                </div>
+                <div class="ba-card">
+                    <div class="ba-label">Fim do semestre</div>
+                    <h4>Foco como vantagem competitiva</h4>
+                    <p>Com a saída da Digix e dedicação integral às startups, o ritmo de entrega aumentou, o time ganhou
+                        direção clara e as decisões estratégicas pararam de ser postergadas. O amadurecimento mais
+                        profundo foi entender que foco não é limitação — é alavanca.</p>
+                </div>
+            </div>
 
-  <p>Além do ganho de foco, o semestre trouxe avanços concretos na capacidade de <strong>liderar sem microgerenciar</strong>: definir critérios claros, dar autonomia e acompanhar resultados sem estar presente em cada decisão. A delegação, que antes gerava ansiedade, passou a ser uma ferramenta estratégica.</p>
+            <p>Além do ganho de foco, o semestre trouxe avanços concretos na capacidade de <strong>liderar sem
+                    microgerenciar</strong>: definir critérios claros, dar autonomia e acompanhar resultados sem estar
+                presente em cada decisão. A delegação, que antes gerava ansiedade, passou a ser uma ferramenta
+                estratégica.</p>
 
-  <h3 class="sub">Carta Profissional — Que profissional quero me tornar?</h3>
-  <blockquote>
-    <p>
-      Quero me tornar um CTO que constrói produtos que importam — não apenas sistemas que funcionam.
-      Acredito que a liderança técnica mais eficaz é aquela que entende o negócio tão bem quanto o código:
-      que consegue traduzir visão estratégica em arquitetura de software, e que sabe exatamente quando
-      estar no detalhe e quando dar espaço para o time voar.
-    </p>
-    <p>
-      Meu caminho não passa pelo emprego tradicional. Passa pela construção de empresas de tecnologia com
-      impacto real, pela internacionalização de soluções brasileiras e pela formação de times onde cada pessoa
-      sabe qual é o seu papel — e por que ele importa. Acredito que os melhores produtos nascem de times
-      que confiam uns nos outros e de líderes que sabem quando desaparecer.
-    </p>
-    <p>
-      Ao final desta jornada na Cesar School, não saio apenas com um diploma de ADS. Saio com dois produtos
-      em produção, um time liderado, decisões difíceis tomadas, erros cometidos e aprendidos — e uma visão
-      muito mais clara de quem sou como profissional, e de quem ainda quero me tornar.
-    </p>
-  </blockquote>
-</section>
+            <h3 class="sub">Carta Profissional — Que profissional quero me tornar?</h3>
+            <blockquote>
+                <p>
+                    Quero me tornar um CTO que constrói produtos que importam — não apenas sistemas que funcionam.
+                    Acredito que a liderança técnica mais eficaz é aquela que entende o negócio tão bem quanto o código:
+                    que consegue traduzir visão estratégica em arquitetura de software, e que sabe exatamente quando
+                    estar no detalhe e quando dar espaço para o time voar.
+                </p>
+                <p>
+                    Meu caminho não passa pelo emprego tradicional. Passa pela construção de empresas de tecnologia com
+                    impacto real, pela internacionalização de soluções brasileiras e pela formação de times onde cada
+                    pessoa
+                    sabe qual é o seu papel — e por que ele importa. Acredito que os melhores produtos nascem de times
+                    que confiam uns nos outros e de líderes que sabem quando desaparecer.
+                </p>
+                <p>
+                    Ao final desta jornada na Cesar School, não saio apenas com um diploma de ADS. Saio com dois
+                    produtos
+                    em produção, um time liderado, decisões difíceis tomadas, erros cometidos e aprendidos — e uma visão
+                    muito mais clara de quem sou como profissional, e de quem ainda quero me tornar.
+                </p>
+            </blockquote>
+        </section>
 
-</div><!-- /wrap -->
+    </div><!-- /wrap -->
 </body>
+
 </html>
